@@ -1,0 +1,8 @@
+Download FFmpeg , it is a open source tool that is used for audio processing
+D:\SPI\Python with ML\class_work\softpro_analytics\ffmpeg\bin
+
+virtual env  :
+create --> python -m venv myenv
+activate --> myenv\Scripts\activate
+deactivate --> myenv\Scripts\deactivate
+install modules from requirements.txt --> pip install -r requirements.txt
